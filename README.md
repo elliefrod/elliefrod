@@ -1,6 +1,6 @@
 # **Hi, I'm Ellie!**
 
-Aspiring Data Analyst | SQL | Data Technology
+Aspiring Data Analyst | Excel | Python | R | SQL | Data Technology
 
 Welcome to my GitHub portfolio! I'm currently developing my skills in data technology and analytics, with an interest in using data to solve problems, identify trends, and support business decisions.
 
